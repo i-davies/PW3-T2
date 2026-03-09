@@ -5,3 +5,7 @@
 ```
 Codigo aqui
 ```
+
+`git init`
+
+`git add .`
